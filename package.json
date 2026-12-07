@@ -1,0 +1,45 @@
+{
+  "name": "confidence-ai-plugins-evals",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p .",
+    "eval": "evals/run.sh anthropic all",
+    "eval:hendrix": "evals/run.sh hendrix all",
+    "eval:hendrix:local": "evals/run.sh local all",
+    "eval:optimizely": "evals/run.sh anthropic migrate-optimizely",
+    "eval:optimizely:local": "evals/run.sh local migrate-optimizely",
+    "eval:posthog": "evals/run.sh anthropic migrate-posthog",
+    "eval:eppo": "evals/run.sh anthropic migrate-eppo",
+    "eval:statsig": "evals/run.sh anthropic migrate-statsig",
+    "eval:onboard": "evals/run.sh anthropic onboard-confidence",
+    "eval:onboard:local": "evals/run.sh local onboard-confidence",
+    "eval:instrument-events": "evals/run.sh anthropic instrument-events",
+    "eval:instrument-events:hendrix": "evals/run.sh hendrix instrument-events",
+    "eval:instrument-events:local": "evals/run.sh local instrument-events",
+    "eval:explore-metric": "evals/run.sh anthropic explore-metric",
+    "eval:explore-metric:hendrix": "evals/run.sh hendrix explore-metric",
+    "eval:explore-metric:local": "evals/run.sh local explore-metric",
+    "eval:multi-turn": "evals/run.sh anthropic multi-turn",
+    "eval:multi-turn:hendrix": "evals/run.sh hendrix multi-turn",
+    "eval:multi-turn:local": "evals/run.sh local multi-turn",
+    "eval:multi-turn:optimizely:local": "evals/run.sh local multi-turn/migrate-optimizely",
+    "eval:multi-turn:onboard": "evals/run.sh anthropic multi-turn/onboard-confidence",
+    "eval:multi-turn:onboard:local": "evals/run.sh local multi-turn/onboard-confidence",
+    "eval:multi-turn:instrument-events": "evals/run.sh anthropic multi-turn/instrument-events",
+    "eval:multi-turn:instrument-events:hendrix": "evals/run.sh hendrix multi-turn/instrument-events",
+    "eval:multi-turn:instrument-events:local": "evals/run.sh local multi-turn/instrument-events"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "braintrust": "^3.44.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "packageManager": "pnpm@11.8.0"
+}
